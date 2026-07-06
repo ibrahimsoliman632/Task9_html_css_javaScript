@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+        <h1>Simple Store</h1>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Products</a></li>
+    </ul>
+</nav>
+<section class="hero">
+    <div class="hero_shop">
+        <h1>Welcome to Simple Store</h1>
+        <p>Discover amazing products at great prices.</p>
+    </div>
+    <img src="./assets/images/shop.png" alt="">
+</section>
+</header>
+<main>
+    <section class="filters">
+    <input type="text" id="searchInput" placeholder="Search products...">
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+    </select>
+    <select id="sortFilter">
+        <option value="" disabled selected>Sort By Price</option>
+        <option value="asc">Low To High</option>
+        <option value="desc">High To Low</option>
+    </select>
+</section>
+<section id="products">
+
+</section>
+<a href="admin.html" class="page-link">Admin Panel</a>
+</main>
+<script src="./assets/js/index.js"></script>
+</body>
+</html>

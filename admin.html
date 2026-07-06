@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body class="admin_body">
+    <header>
+        <h1>Admin Panel</h1>
+    </header>
+    <main>
+        <form id="addProduct">
+            <h2>Add Product</h2>
+            <input type="text" id="name" placeholder="Product Name">
+            <input type="number" id="price" placeholder="Price">
+            <input type="text" id="category" placeholder="Category">
+            <input type="text" id="image" placeholder="Image URL">
+            <input type="submit" value="add">
+        </form >
+
+<table class="products-table" border="1" cellpadding="10">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Category</th>
+            <th>Image</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody">
+    </tbody>
+</table>
+<a href="index.html" class="page-link">Back to Store</a>
+    </main>
+<script src="./assets/js/admin.js"></script>
+</body>
+</html>
